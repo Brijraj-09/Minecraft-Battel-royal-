@@ -1,0 +1,16 @@
+{
+  "name": "Minecraft Duel 3D",
+  "short_name": "Duel 3D",
+  "start_url": "/Minecraft-Battel-royal-/index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#04080d",
+  "theme_color": "#07121c",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/686/686589.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
